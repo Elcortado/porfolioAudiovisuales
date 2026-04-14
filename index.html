@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VISIÓN · Portfolio Audiovisual</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">VISIÓN</div>
+    <ul class="nav-links">
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#resultados">Resultados</a></li>
+      <li><a href="#contacto" class="nav-cta">Contactar</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-grain"></div>
+      <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1800&q=80" alt="hero bg" class="hero-img" id="hero-img-1" />
+      <img src="https://images.unsplash.com/photo-1536240478700-b869ad10e2e2?w=1800&q=80" alt="hero bg" class="hero-img" id="hero-img-2" />
+      <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=1800&q=80" alt="hero bg" class="hero-img" id="hero-img-3" />
+    </div>
+    <div class="hero-content">
+      <div class="hero-tag">Producción Audiovisual Profesional</div>
+      <h1 class="hero-title">
+        <span class="line">Contenido</span>
+        <span class="line italic">que conecta,</span>
+        <span class="line">impacta y vende.</span>
+      </h1>
+      <p class="hero-sub">Historias visuales que generan resultados reales para tu marca.</p>
+      <div class="hero-ctas">
+        <a href="#portfolio" class="btn btn-primary">Ver trabajos</a>
+        <a href="#contacto" class="btn btn-ghost">Contactar</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-counter">
+      <div class="counter-item" data-target="120">0</div>
+      <div class="counter-label">Proyectos</div>
+      <div class="counter-divider"></div>
+      <div class="counter-item" data-target="8">0</div>
+      <div class="counter-label">Años</div>
+      <div class="counter-divider"></div>
+      <div class="counter-item" data-target="60">0</div>
+      <div class="counter-label">Clientes</div>
+    </div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section id="sobre-mi">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-images">
+          <div class="img-stack">
+            <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=600&q=80" alt="creador" class="img-main" />
+            <img src="https://images.unsplash.com/photo-1546820389-44d77e1f3b31?w=400&q=80" alt="detalle" class="img-accent" />
+            <div class="img-badge">
+              <span class="badge-num">8+</span>
+              <span class="badge-text">años de experiencia</span>
+            </div>
+          </div>
+        </div>
+        <div class="sobre-text">
+          <div class="section-tag">Sobre mí</div>
+          <h2>Creador de historias<br/><em>con propósito</em></h2>
+          <p class="lead">Soy creador audiovisual especializado en contenido para marcas y redes sociales. Mi enfoque es generar piezas que no solo se vean bien, sino que comuniquen y generen resultados.</p>
+          <p>Trabajo con marcas, emprendedores y agencias que quieren diferenciarse. Desde campañas publicitarias hasta reels virales, cada proyecto es una oportunidad de contar algo que valga la pena ver.</p>
+          <div class="sobre-pills">
+            <span class="pill">📸 Fotografía</span>
+            <span class="pill">🎬 Video</span>
+            <span class="pill">✂️ Edición</span>
+            <span class="pill">🎨 Color grading</span>
+            <span class="pill">📱 Redes sociales</span>
+            <span class="pill">🎯 Publicidad</span>
+          </div>
+          <a href="#contacto" class="btn btn-primary">Hablemos de tu proyecto</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Trabajos</div>
+        <h2>Portfolio <em>curado</em></h2>
+        <p>Una selección de los proyectos que mejor representan mi estilo y capacidad.</p>
+      </div>
+
+      <div class="portfolio-filters">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="publicidad">Publicidad</button>
+        <button class="filter-btn" data-filter="redes">Redes</button>
+        <button class="filter-btn" data-filter="eventos">Eventos</button>
+        <button class="filter-btn" data-filter="edicion">Edición</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolio-grid">
+
+        <div class="portfolio-item big" data-category="publicidad">
+          <div class="pf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=800&q=80" alt="Campaña marca ropa" />
+            <div class="pf-overlay">
+              <div class="pf-info">
+                <span class="pf-cat">Publicidad · Indumentaria</span>
+                <h3>Campaña Verano 2024</h3>
+                <p>Video publicitario para lanzamiento de colección</p>
+                <a href="#" class="pf-link">Ver proyecto →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="redes">
+          <div class="pf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=600&q=80" alt="Redes sociales" />
+            <div class="pf-overlay">
+              <div class="pf-info">
+                <span class="pf-cat">Redes · Lifestyle</span>
+                <h3>Pack Reels Mensuales</h3>
+                <p>Contenido estratégico para Instagram</p>
+                <a href="#" class="pf-link">Ver proyecto →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="eventos">
+          <div class="pf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&q=80" alt="Evento corporativo" />
+            <div class="pf-overlay">
+              <div class="pf-info">
+                <span class="pf-cat">Evento · Corporativo</span>
+                <h3>Tech Summit 2024</h3>
+                <p>Cobertura completa de evento empresarial</p>
+                <a href="#" class="pf-link">Ver proyecto →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="edicion">
+          <div class="pf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1608306448197-e83633f1261c?w=600&q=80" alt="Edición de video" />
+            <div class="pf-overlay">
+              <div class="pf-info">
+                <span class="pf-cat">Edición · Documental</span>
+                <h3>Documental Artesanal</h3>
+                <p>Edición y color grading para mini-doc</p>
+                <a href="#" class="pf-link">Ver proyecto →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="publicidad">
+          <div class="pf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80" alt="Publicidad gastronomía" />
+            <div class="pf-overlay">
+              <div class="pf-info">
+                <span class="pf-cat">Publicidad · Gastronomía</span>
+                <h3>Restaurante El Origen</h3>
+                <p>Campaña de apertura para restaurante</p>
+                <a href="#" class="pf-link">Ver proyecto →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item big" data-category="redes">
+          <div class="pf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1541532713592-79a0317b6b77?w=800&q=80" alt="Contenido fitness" />
+            <div class="pf-overlay">
+              <div class="pf-info">
+                <span class="pf-cat">Redes · Fitness</span>
+                <h3>Marca Personal Fitness</h3>
+                <p>Identidad visual y contenido para coach de fitness</p>
+                <a href="#" class="pf-link">Ver proyecto →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="eventos">
+          <div class="pf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80" alt="Boda" />
+            <div class="pf-overlay">
+              <div class="pf-info">
+                <span class="pf-cat">Evento · Social</span>
+                <h3>Boda Romina & Lucas</h3>
+                <p>Cobertura cinematográfica de boda</p>
+                <a href="#" class="pf-link">Ver proyecto →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="edicion">
+          <div class="pf-img-wrap">
+            <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=600&q=80" alt="Fotografía producto" />
+            <div class="pf-overlay">
+              <div class="pf-info">
+                <span class="pf-cat">Fotografía · Producto</span>
+                <h3>Catálogo Cosmética</h3>
+                <p>Fotografía de producto con retoque profesional</p>
+                <a href="#" class="pf-link">Ver proyecto →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios">
+    <div class="servicios-bg">
+      <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?w=1800&q=80" alt="bg" />
+      <div class="servicios-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="section-header light">
+        <div class="section-tag">Servicios</div>
+        <h2>Lo que <em>hago</em></h2>
+      </div>
+      <div class="servicios-grid">
+        <div class="servicio-card">
+          <div class="srv-icon">🎬</div>
+          <h3>Producción de Video</h3>
+          <p>Desde la idea hasta el render final. Publicidad, corporativo, documental.</p>
+          <ul>
+            <li>Preproducción completa</li>
+            <li>Dirección y fotografía</li>
+            <li>Postproducción</li>
+          </ul>
+        </div>
+        <div class="servicio-card featured">
+          <div class="srv-icon">✂️</div>
+          <h3>Edición Profesional</h3>
+          <p>Transformo tu material en bruto en contenido que engancha desde el primer segundo.</p>
+          <ul>
+            <li>Edición narrativa</li>
+            <li>Color grading</li>
+            <li>Motion graphics</li>
+          </ul>
+          <span class="srv-badge">Más pedido</span>
+        </div>
+        <div class="servicio-card">
+          <div class="srv-icon">📱</div>
+          <h3>Contenido para Redes</h3>
+          <p>Reels, stories y posts optimizados para cada plataforma.</p>
+          <ul>
+            <li>Estrategia de contenido</li>
+            <li>Packs mensuales</li>
+            <li>Adaptación multiplataforma</li>
+          </ul>
+        </div>
+        <div class="servicio-card">
+          <div class="srv-icon">📸</div>
+          <h3>Fotografía de Producto</h3>
+          <p>Imágenes que comunican valor y aumentan conversiones.</p>
+          <ul>
+            <li>E-commerce</li>
+            <li>Catálogos</li>
+            <li>Editorial</li>
+          </ul>
+        </div>
+        <div class="servicio-card">
+          <div class="srv-icon">🎉</div>
+          <h3>Cobertura de Eventos</h3>
+          <p>Bodas, corporativos, lanzamientos y más.</p>
+          <ul>
+            <li>Foto y video</li>
+            <li>Edición express</li>
+            <li>Transmisiones en vivo</li>
+          </ul>
+        </div>
+        <div class="servicio-card">
+          <div class="srv-icon">🎯</div>
+          <h3>Campañas Publicitarias</h3>
+          <p>Contenido diseñado para convertir y escalar en pauta digital.</p>
+          <ul>
+            <li>Conceptualización</li>
+            <li>Producción y edición</li>
+            <li>Versiones para ads</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTADOS -->
+  <section id="resultados">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Casos de éxito</div>
+        <h2>Resultados <em>reales</em></h2>
+        <p>Datos concretos de proyectos reales. Así es como paso de "editor" a "solución".</p>
+      </div>
+      <div class="resultados-grid">
+        <div class="resultado-card">
+          <div class="res-img">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=500&q=80" alt="Marca ropa" />
+          </div>
+          <div class="res-content">
+            <span class="res-cat">Indumentaria</span>
+            <h3>Marca de ropa local</h3>
+            <p>Video de lanzamiento de colección para Instagram y TikTok.</p>
+            <div class="res-stats">
+              <div class="stat"><span class="stat-num">+50%</span><span class="stat-label">Engagement</span></div>
+              <div class="stat"><span class="stat-num">2.3M</span><span class="stat-label">Vistas orgánicas</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="resultado-card">
+          <div class="res-img">
+            <img src="https://images.unsplash.com/photo-1556742031-c6961e8560b0?w=500&q=80" alt="E-commerce" />
+          </div>
+          <div class="res-content">
+            <span class="res-cat">E-commerce</span>
+            <h3>Tienda online de cosmética</h3>
+            <p>Pack de fotos y videos de productos para catálogo y ads.</p>
+            <div class="res-stats">
+              <div class="stat"><span class="stat-num">+35%</span><span class="stat-label">Conversión</span></div>
+              <div class="stat"><span class="stat-num">+80%</span><span class="stat-label">Tiempo en web</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="resultado-card">
+          <div class="res-img">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=500&q=80" alt="Emprendimiento" />
+          </div>
+          <div class="res-content">
+            <span class="res-cat">Emprendimiento</span>
+            <h3>Coach de negocios</h3>
+            <p>Contenido mensual para posicionamiento en redes.</p>
+            <div class="res-stats">
+              <div class="stat"><span class="stat-num">+200</span><span class="stat-label">Consultas/mes</span></div>
+              <div class="stat"><span class="stat-num">x3</span><span class="stat-label">Seguidores en 90 días</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section id="testimonios">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Testimonios</div>
+        <h2>Lo que dicen <em>mis clientes</em></h2>
+      </div>
+      <div class="testimonios-slider" id="testimonios-slider">
+        <div class="testi-track" id="testi-track">
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <blockquote>"Elevó completamente la calidad de nuestro contenido. Cada pieza parece sacada de una producción de alto presupuesto."</blockquote>
+            <div class="testi-author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&q=80" alt="María G." />
+              <div>
+                <strong>María González</strong>
+                <span>Fundadora · Marca Nativa</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <blockquote>"Muy profesional y entendió perfecto lo que necesitábamos. El video generó más consultas que cualquier campaña que habíamos hecho."</blockquote>
+            <div class="testi-author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=80" alt="Rodrigo M." />
+              <div>
+                <strong>Rodrigo Méndez</strong>
+                <span>CEO · TechStart</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <blockquote>"La cobertura de nuestra boda fue increíble. Capturó cada momento de manera cinematográfica. Lo recomendaría sin dudarlo."</blockquote>
+            <div class="testi-author">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&q=80" alt="Camila R." />
+              <div>
+                <strong>Camila Rojas</strong>
+                <span>Cliente particular</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">★★★★★</div>
+            <blockquote>"Trabajamos juntos hace 2 años y no cambiamos. La constancia, la calidad y los resultados hablan por sí solos."</blockquote>
+            <div class="testi-author">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&q=80" alt="Tomás V." />
+              <div>
+                <strong>Tomás Vidal</strong>
+                <span>Director de marketing · FitLife</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-controls">
+        <button id="testi-prev" aria-label="Anterior">←</button>
+        <div class="testi-dots" id="testi-dots"></div>
+        <button id="testi-next" aria-label="Siguiente">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIFERENCIAL -->
+  <section id="diferencial">
+    <div class="diferencial-inner">
+      <div class="dif-left">
+        <div class="section-tag">¿Por qué yo?</div>
+        <h2>Mi <em>diferencial</em></h2>
+        <p>No soy solo técnico. Soy un creador que piensa en resultados antes de encender la cámara.</p>
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80" alt="diferencial" class="dif-img" />
+      </div>
+      <div class="dif-right">
+        <div class="dif-item">
+          <div class="dif-icon">⚡</div>
+          <div>
+            <h4>Entrega rápida</h4>
+            <p>Cumplimiento de plazos sin sacrificar calidad. Entregas en los tiempos acordados, siempre.</p>
+          </div>
+        </div>
+        <div class="dif-item">
+          <div class="dif-icon">📱</div>
+          <div>
+            <h4>Adaptado a redes</h4>
+            <p>Contenido pensado primero para el scroll. Formatos, ritmos y hooks optimizados por plataforma.</p>
+          </div>
+        </div>
+        <div class="dif-item">
+          <div class="dif-icon">📈</div>
+          <div>
+            <h4>Enfoque en resultados</h4>
+            <p>No creo contenido para que se vea bonito. Lo creo para que genere ventas, seguidores y conversiones.</p>
+          </div>
+        </div>
+        <div class="dif-item">
+          <div class="dif-icon">🎨</div>
+          <div>
+            <h4>Creatividad + estrategia</h4>
+            <p>Combino visión artística con pensamiento estratégico. Cada pieza tiene propósito narrativo y comercial.</p>
+          </div>
+        </div>
+        <div class="dif-item">
+          <div class="dif-icon">🤝</div>
+          <div>
+            <h4>Proceso colaborativo</h4>
+            <p>Trabajo codo a codo con vos. Briefing claro, revisiones incluidas, comunicación constante.</p>
+          </div>
+        </div>
+        <div class="dif-item">
+          <div class="dif-icon">🎯</div>
+          <div>
+            <h4>Especialización</h4>
+            <p>No hago de todo. Me especializo en contenido audiovisual para marcas que quieren crecer.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section id="cta-banner">
+    <div class="cta-bg">
+      <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?w=1800&q=80" alt="cta bg" />
+      <div class="cta-overlay"></div>
+    </div>
+    <div class="cta-content">
+      <p class="cta-pre">¿Listo para el siguiente nivel?</p>
+      <h2>🚀 Llevá tu contenido<br/><em>más lejos</em></h2>
+      <p class="cta-sub">Hablemos de tu proyecto. Sin compromiso, con resultados.</p>
+      <div class="cta-btns">
+        <a href="https://wa.me/5491100000000?text=Hola!%20Vi%20tu%20portfolio%20y%20quiero%20consultarte%20sobre%20un%20proyecto." class="btn btn-whatsapp" target="_blank">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Contactar por WhatsApp
+        </a>
+        <a href="#contacto" class="btn btn-outline-white">Solicitar presupuesto</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">FAQ</div>
+        <h2>Preguntas <em>frecuentes</em></h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q">¿Trabajás con marcas chicas o emprendimientos? <span class="faq-icon">+</span></button>
+          <div class="faq-a">
+            <p>Sí, absolutamente. Muchos de mis mejores proyectos son con marcas en crecimiento. Me interesa trabajar con negocios que quieran crecer y entiendan el valor del contenido de calidad, sin importar su tamaño actual.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">¿Hacés contenido para redes sociales? <span class="faq-icon">+</span></button>
+          <div class="faq-a">
+            <p>Es una de mis especialidades. Creo reels, stories, posts y videos cortos optimizados para Instagram, TikTok, YouTube Shorts y más. Cada formato tiene su lógica y la conozco bien.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">¿Cuánto tarda un proyecto? <span class="faq-icon">+</span></button>
+          <div class="faq-a">
+            <p>Depende del alcance. Un reel sencillo puede estar listo en 48–72 horas. Una producción completa con shooting y edición puede llevar entre 1 y 3 semanas. Siempre acordamos un cronograma claro antes de empezar.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">¿Los proyectos incluyen edición? <span class="faq-icon">+</span></button>
+          <div class="faq-a">
+            <p>Sí. Todos mis paquetes de producción incluyen edición completa, color grading y mezcla de audio. Si solo necesitás edición de material tuyo, también lo hago por separado.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">¿Cómo es el proceso de trabajo? <span class="faq-icon">+</span></button>
+          <div class="faq-a">
+            <p>Empezamos con una llamada de briefing para entender tu marca, objetivo y público. Luego presento una propuesta creativa, hacemos el shooting, la edición y entrego el material con revisiones incluidas. Simple, claro y colaborativo.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">¿Cuántas revisiones incluye? <span class="faq-icon">+</span></button>
+          <div class="faq-a">
+            <p>Todos los proyectos incluyen 2 rondas de revisión. Esto suele ser más que suficiente para llegar al resultado perfecto. Revisiones adicionales tienen un costo extra, que se informa con transparencia.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto">
+    <div class="container">
+      <div class="contacto-grid">
+        <div class="contacto-left">
+          <div class="section-tag">Contacto</div>
+          <h2>Hablemos de<br/><em>tu proyecto</em></h2>
+          <p>¿Tenés una idea, un lanzamiento, un evento? Contame qué necesitás y te armo una propuesta a medida.</p>
+          <div class="contacto-info">
+            <div class="ci-item">
+              <span class="ci-icon">📧</span>
+              <span>hola@visionaudiovisual.com</span>
+            </div>
+            <div class="ci-item">
+              <span class="ci-icon">📱</span>
+              <span>+54 9 11 0000-0000</span>
+            </div>
+            <div class="ci-item">
+              <span class="ci-icon">📍</span>
+              <span>Buenos Aires, Argentina · Trabajo remoto</span>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" fill="none" stroke="currentColor" stroke-width="2"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="TikTok">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.27 8.27 0 004.84 1.55V6.79a4.85 4.85 0 01-1.07-.1z"/></svg>
+            </a>
+            <a href="#" aria-label="Vimeo">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 7.42c-.09 2.05-1.52 4.85-4.3 8.41C14.84 19.5 12.4 21 10.41 21c-1.26 0-2.33-1.17-3.19-3.5L5.58 11.4C4.95 9.07 4.28 7.9 3.57 7.9c-.15 0-.69.32-1.6.97L1 7.72c1-.88 1.99-1.76 2.96-2.65 1.34-1.16 2.34-1.77 3.01-1.83 1.58-.15 2.56.93 2.93 3.24.4 2.47.67 4.01.82 4.62.46 2.06.96 3.09 1.5 3.09.42 0 1.06-.67 1.92-2 .85-1.34 1.31-2.36 1.36-3.07.12-1.16-.33-1.74-1.36-1.74-.49 0-.99.11-1.51.33.99-3.28 2.9-4.87 5.71-4.78 2.08.06 3.07 1.42 2.96 4.01z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="contacto-right">
+          <form class="contacto-form" id="contacto-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="tu@email.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="servicio">Servicio de interés</label>
+              <select id="servicio" name="servicio">
+                <option value="">Seleccioná un servicio</option>
+                <option value="produccion">Producción de video</option>
+                <option value="edicion">Edición profesional</option>
+                <option value="redes">Contenido para redes</option>
+                <option value="fotografia">Fotografía de producto</option>
+                <option value="eventos">Cobertura de eventos</option>
+                <option value="campaña">Campaña publicitaria</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Contame tu proyecto</label>
+              <textarea id="mensaje" name="mensaje" rows="5" placeholder="¿Qué tenés en mente? Contame sobre tu marca, objetivo y cualquier detalle relevante..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Enviar consulta →</button>
+            <p class="form-note">Respondo en menos de 24 horas hábiles.</p>
+          </form>
+          <div class="form-success" id="form-success">
+            <div class="success-icon">✓</div>
+            <h3>¡Mensaje enviado!</h3>
+            <p>Te respondo en menos de 24 horas. Mientras tanto, podés ver más trabajos en Instagram.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">VISIÓN</div>
+          <p>Producción audiovisual profesional para marcas que quieren crecer.</p>
+        </div>
+        <div class="footer-links">
+          <h5>Navegación</h5>
+          <ul>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#resultados">Resultados</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h5>Servicios</h5>
+          <ul>
+            <li><a href="#">Producción de video</a></li>
+            <li><a href="#">Edición profesional</a></li>
+            <li><a href="#">Contenido para redes</a></li>
+            <li><a href="#">Fotografía de producto</a></li>
+            <li><a href="#">Cobertura de eventos</a></li>
+          </ul>
+        </div>
+        <div class="footer-cta">
+          <h5>¿Empezamos?</h5>
+          <p>Escribime y hablemos de tu proyecto.</p>
+          <a href="https://wa.me/5491100000000" class="btn btn-primary btn-sm" target="_blank">WhatsApp →</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2024 VISIÓN Audiovisual. Todos los derechos reservados.</span>
+        <span>Hecho con ❤️ en Buenos Aires</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
